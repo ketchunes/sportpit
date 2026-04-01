@@ -1,6 +1,6 @@
 <template>
   <div>
-    <div class="navbar bg-base-100 px-10 shadow-sm">
+    <div class="navbar bg-base-100 px-1вм0 shadow-sm">
       <div class="navbar-start">
         <div class="dropdown">
           <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
@@ -14,7 +14,7 @@
               <a>Parent</a>
               <ul class="p-2">
                 <li><a>Submenu 1</a></li>
-                <li><a>Submenu 2</a></li>
+                <li><a>Submenud 2</a></li>
               </ul>
             </li>
             <li><a>Item 3</a></li>
