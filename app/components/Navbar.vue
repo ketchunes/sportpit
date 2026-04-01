@@ -14,7 +14,7 @@
               <a>Parent</a>
               <ul class="p-2">
                 <li><a>Submenu 1</a></li>
-                <li><a>Submenud 2</a></li>
+                <li><a>Submsssenud 2</a></li>
               </ul>
             </li>
             <li><a>Item 3</a></li>
